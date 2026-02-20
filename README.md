@@ -6,4 +6,4 @@ We were given a dataset to train and test with, but the scoring dataset was not 
 
 Read the original project instructions: [instructions.md](./instructions.md)
 
-The code for the model in [main.py](./main.py)
+The code for the model: [main.py](./main.py)
