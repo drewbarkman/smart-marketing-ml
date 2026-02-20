@@ -4,6 +4,6 @@ This is my final project from Data Science Programming 2, a class at UW-Madison 
 
 We were given a dataset to train and test with, but the scoring dataset was not accessible to us, so we couldn't see our final score on our end. My model was strong enough to hold up, scoring 92.6% accuracy! 
 
-Read the original project instructions: [instructions.md](./instructions.md),
+Read the original project instructions: [instructions.md](./instructions.md)
 
-THe code for the model in [main.py](./main.py).
+The code for the model in [main.py](./main.py)
